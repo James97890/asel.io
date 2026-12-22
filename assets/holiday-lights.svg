@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" fill="none">
+ <defs>
+  <linearGradient id="wire" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5c88f"/><stop offset=".5" stop-color="#76502c"/><stop offset="1" stop-color="#d4ad70"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6df9a"/><stop offset=".38" stop-color="#95632a"/><stop offset=".7" stop-color="#4d2d15"/><stop offset="1" stop-color="#e3bb6d"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb6a1"/><stop offset=".28" stop-color="#e43c31"/><stop offset=".72" stop-color="#a70e13"/><stop offset="1" stop-color="#5c0708"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f4a9"/><stop offset=".3" stop-color="#58ad51"/><stop offset=".72" stop-color="#17602e"/><stop offset="1" stop-color="#09351d"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2b2"/><stop offset=".3" stop-color="#f6c348"/><stop offset=".72" stop-color="#c27a13"/><stop offset="1" stop-color="#70400a"/></linearGradient>
+  <radialGradient id="redGlow"><stop stop-color="#ff564a" stop-opacity=".5"/><stop offset="1" stop-color="#ff342d" stop-opacity="0"/></radialGradient>
+  <radialGradient id="greenGlow"><stop stop-color="#72e88b" stop-opacity=".42"/><stop offset="1" stop-color="#48c75c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="amberGlow"><stop stop-color="#ffd65f" stop-opacity=".52"/><stop offset="1" stop-color="#ffc13c" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="bulbShadow" x="-80%" y="-60%" width="260%" height="250%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#190600" flood-opacity=".55"/></filter>
+ </defs>
+ <path d="M5 13 C55 6 79 35 122 34 S190 19 231 27 S307 34 355 9" stroke="#2a160c" stroke-width="5" opacity=".6" stroke-linecap="round"/>
+ <path d="M5 11 C55 4 79 33 122 32 S190 17 231 25 S307 32 355 7" stroke="url(#wire)" stroke-width="2.3" stroke-linecap="round"/>
+ <g>
+  <ellipse cx="43" cy="62" rx="35" ry="39" fill="url(#redGlow)" filter="url(#soft)"/>
+  <path d="M37 16h12v12H37z" fill="url(#brass)" stroke="#f2d396" stroke-width=".8"/><path d="M35 23h16v5H35z" fill="#6d451f"/>
+  <path d="M38 27 C25 41 24 56 32 74 C36 83 50 83 54 74 C62 56 61 41 48 27Z" fill="url(#red)" stroke="#f7b9a3" stroke-width="1" filter="url(#bulbShadow)"/>
+  <path d="M43 37v26m-4-4 4-6 4 6m-4-16v16" stroke="#fff5be" stroke-width="1.5" stroke-linecap="round" opacity=".92"/>
+  <path d="M37 39q-4 12-1 23" stroke="#fff" stroke-width="2.2" opacity=".55" stroke-linecap="round"/>
+ </g>
+ <g>
+  <ellipse cx="111" cy="76" rx="33" ry="37" fill="url(#greenGlow)" filter="url(#soft)"/>
+  <path d="M105 37h12v12h-12z" fill="url(#brass)" stroke="#f2d396" stroke-width=".8"/><path d="M103 44h16v5h-16z" fill="#6d451f"/>
+  <path d="M106 48 C93 62 92 77 100 95 C104 104 118 104 122 95 C130 77 129 62 116 48Z" fill="url(#green)" stroke="#d9f2b7" stroke-width="1" filter="url(#bulbShadow)"/>
+  <path d="M111 58v26m-4-4 4-6 4 6m-4-16v16" stroke="#f1ffbf" stroke-width="1.5" stroke-linecap="round" opacity=".94"/>
+  <path d="M105 60q-4 12-1 23" stroke="#fff" stroke-width="2.2" opacity=".55" stroke-linecap="round"/>
+ </g>
+ <g>
+  <ellipse cx="180" cy="70" rx="34" ry="40" fill="url(#amberGlow)" filter="url(#soft)"/>
+  <path d="M174 24h12v12h-12z" fill="url(#brass)" stroke="#f2d396" stroke-width=".8"/><path d="M172 31h16v5h-16z" fill="#6d451f"/>
+  <path d="M175 35 C162 49 161 64 169 82 C173 91 187 91 191 82 C199 64 198 49 185 35Z" fill="url(#amber)" stroke="#fff0b0" stroke-width="1" filter="url(#bulbShadow)"/>
+  <path d="M180 45v26m-4-4 4-6 4 6m-4-16v16" stroke="#fff9c9" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M174 47q-4 12-1 23" stroke="#fff" stroke-width="2.2" opacity=".6" stroke-linecap="round"/>
+ </g>
+ <g>
+  <ellipse cx="249" cy="70" rx="33" ry="37" fill="url(#greenGlow)" filter="url(#soft)"/>
+  <path d="M243 31h12v12h-12z" fill="url(#brass)" stroke="#f2d396" stroke-width=".8"/><path d="M241 38h16v5h-16z" fill="#6d451f"/>
+  <path d="M244 42 C231 56 230 71 238 89 C242 98 256 98 260 89 C268 71 267 56 254 42Z" fill="url(#green)" stroke="#d9f2b7" stroke-width="1" filter="url(#bulbShadow)"/>
+  <path d="M249 52v26m-4-4 4-6 4 6m-4-16v16" stroke="#f1ffbf" stroke-width="1.5" stroke-linecap="round" opacity=".94"/>
+  <path d="M243 54q-4 12-1 23" stroke="#fff" stroke-width="2.2" opacity=".55" stroke-linecap="round"/>
+ </g>
+ <g>
+  <ellipse cx="317" cy="61" rx="35" ry="39" fill="url(#redGlow)" filter="url(#soft)"/>
+  <path d="M311 14h12v12h-12z" fill="url(#brass)" stroke="#f2d396" stroke-width=".8"/><path d="M309 21h16v5h-16z" fill="#6d451f"/>
+  <path d="M312 25 C299 39 298 54 306 72 C310 81 324 81 328 72 C336 54 335 39 322 25Z" fill="url(#red)" stroke="#f7b9a3" stroke-width="1" filter="url(#bulbShadow)"/>
+  <path d="M317 35v26m-4-4 4-6 4 6m-4-16v16" stroke="#fff5be" stroke-width="1.5" stroke-linecap="round" opacity=".92"/>
+  <path d="M311 37q-4 12-1 23" stroke="#fff" stroke-width="2.2" opacity=".55" stroke-linecap="round"/>
+ </g>
+</svg>

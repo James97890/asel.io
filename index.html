@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4b0b02">
+  <meta name="description" content="A little Christmas surprise, made with love.">
+  <title>Асель жаңа жылыңмен!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Great+Vibes&family=Noto+Serif:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="experience" id="experience">
+    <div class="snow-field" aria-hidden="true"></div>
+
+    <!-- 01: opening screen -->
+    <section class="screen home-screen is-active" data-screen="home" aria-label="Christmas greeting">
+      <img class="hanging-decoration" src="assets/hanging-decor.svg" alt="" aria-hidden="true">
+      <div class="home-copy">
+        <h1 class="script home-title">Асель жаңа жылыңмен!</h1>
+        <button class="main-gift" id="openGift" aria-label="Open the Christmas gift">
+          <span class="gift-lid"></span>
+          <span class="gift-base"></span>
+          <span class="gift-ribbon ribbon-vertical"></span>
+          <span class="gift-ribbon ribbon-horizontal"></span>
+          <span class="gift-bow"><i></i><i></i><b></b></span>
+          <span class="gift-shine"></span>
+        </button>
+        <p class="tap-copy">Сыйлықтарыңды көру үшін қорабқа бас</p>
+      </div>
+      <svg class="bottom-doodle" viewBox="0 0 300 150" aria-hidden="true">
+        <g fill="none" stroke="#d8ad8c" stroke-width="1.25" opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 133c34-4 46-3 71 0m10 0c28-1 48-3 76 0"/><path d="M186 132c11-26 21-44 39-61 15 21 26 40 39 61M207 107l18-16 18 16m-35 8 17-16 18 16m-49 8 31-27 31 27"/>
+          <path d="M232 71v-24m-6 7 6-7 6 7"/>
+          <path d="M28 96l4 4 4-4m-10-10 6 6 6-6m-6-12v10"/>
+        </g>
+        <g fill="#d8ad8c" opacity=".65"><circle cx="19" cy="64" r="1.6"/><circle cx="47" cy="35" r="1.2"/><circle cx="73" cy="81" r="1.4"/><circle cx="102" cy="58" r="1.1"/><circle cx="155" cy="90" r="1.3"/></g>
+      </svg>
+    </section>
+
+    <!-- 02: gift selection -->
+    <section class="screen gifts-screen" data-screen="gifts" aria-label="Choose a gift">
+      <h2 class="script gift-heading">Саған арналған жаңа жылдық сыйлықтар</h2>
+      <div class="gift-menu">
+        <button class="gift-choice" data-open="letter">
+          <span class="choice-art envelope-art"><img src="assets/envelope.svg" alt=""></span>
+          <span class="choice-label">Message</span>
+        </button>
+        <button class="gift-choice" data-open="memory">
+          <span class="choice-art teddy-art"><img src="assets/teddy.svg" alt=""></span>
+          <span class="choice-label">Memories</span>
+        </button>
+        <button class="gift-choice" data-open="flowers">
+          <span class="choice-art flowers-art"><img src="assets/flowers-small.svg" alt=""></span>
+          <span class="choice-label">Flowers</span>
+        </button>
+      </div>
+      <div class="menu-sparkles" aria-hidden="true">✧　·　✦　·　✧</div>
+    </section>
+
+    <!-- 03: letter -->
+    <section class="screen letter-screen" data-screen="letter" aria-label="Christmas letter">
+      <div class="snowflake-cluster snowflake-left" aria-hidden="true">
+        <span>✺</span><span>✧</span><span>❉</span><span>✣</span><span>✺</span>
+      </div>
+      <div class="snowflake-cluster snowflake-right" aria-hidden="true">
+        <span>✧</span><span>✺</span><span>❉</span><span>✣</span>
+      </div>
+      <article class="letter-stack">
+        <div class="letter-paper paper-shadow paper-back"></div>
+        <div class="letter-paper paper-shadow paper-middle"></div>
+        <div class="letter-paper paper-front">
+          <img class="letter-bow" src="assets/plaid-bow.svg" alt="">
+          <h2 class="script letter-title">Балдай тәтті Асель!</h2>
+          <p class="letter-text">Сенің мінезіңдегі ең ұнайтын қасиет — қандай жағдай болса да, өз қалпыңнан таймайтының. Кейде қырсықсың, кейде тым үндемей қаласың, бірақ соның бәрі сені өзгеше етеді. Жаңа жылда өзіңе күмәнданбай, қалаған нәрсеңе батыл қадам бассаң екен. Ішіңде жүрген ойларыңды айтып, бәрін жалғыз көтеруге тырыспа. Осы жылы бірге күліп, еске алып отыратын сәттеріміз одан да көп болсын!♡</p>
+          <img class="kitty-sticker" src="assets/kitty.svg" alt="">
+        </div>
+      </article>
+      <button class="next-button" data-next="gifts">Келесі</button>
+    </section>
+
+    <!-- 04: memory -->
+    <section class="screen memory-screen" data-screen="memory" aria-label="A favorite memory">
+      <article class="memory-paper">
+        <span class="memory-bow">♡</span>
+        <p>Жаңа жылда саған айтар тілегім — ешкімге ұнау үшін өзіңді өзгертпе. Кейде қырсық, кейде тым салмақты болғаныңмен, сенің шынайы мінезіңді бағалаймын. Осы жылы көңіліңе кірбің түсіретін адамдар азайып, жаныңда өзіңді еркін сезінетін жандар көбейсін. Бірге өткізген күндеріміз кейін еске алып күлетін әдемі естеліктерге айналсын.</p>
+        <span class="paper-star star-left">★</span><span class="paper-star star-right">★</span>
+      </article>
+      <figure class="memory-polaroid">
+        <span class="film-mark">♥ 400 · 36</span>
+        <img src="1.jpg" alt="Photo 1" data-photo-number="1">
+        <figcaption></figcaption>
+      </figure>
+      <img class="memory-lights" src="assets/holiday-lights.svg" alt="" aria-hidden="true">
+      <button class="next-button" data-next="gallery">Келесі</button>
+    </section>
+
+    <!-- 05: four-photo Polaroid gallery -->
+    <section class="screen gallery-screen" data-screen="gallery" aria-label="Photo gallery">
+      <img class="gallery-lights" src="assets/holiday-lights.svg" alt="" aria-hidden="true">
+      <h2 class="script gallery-title">Кішкентай күн шуағы!</h2>
+      <div class="polaroid-gallery">
+        <figure class="polaroid polaroid-a"><img src="2.jpg" alt="Photo 2" data-photo-number="2"><figcaption>2</figcaption></figure>
+        <figure class="polaroid polaroid-b"><img src="3.jpg" alt="Photo 3" data-photo-number="3"><figcaption>3</figcaption></figure>
+        <figure class="polaroid polaroid-c"><img src="4.jpg" alt="Photo 4" data-photo-number="4"><figcaption>4</figcaption></figure>
+        <figure class="polaroid polaroid-d"><img src="5.jpg" alt="Photo 5" data-photo-number="5"><figcaption>5</figcaption></figure>
+      </div>
+      <p class="gallery-caption">Сенің бір қасиетің ұнайды: кейде бір ауыз әзіліңмен көңіл-күйімді көтеріп жібересің. Мінезің де, өзіңе ғана тән қылықтарың да сені ерекше етеді. Жаңа жылда көптен бері ойыңда жүрген, бірақ бастауға батылың жетпей жүрген істеріңді қолға алсаң екен. Өзіңді дәлелдеуге емес, өзің қалағандай өмір сүруге көбірек уақыт бөл. Ал бізде әлі талай күлкілі оқиға, түнгі әңгіме мен жақсы естеліктер болсын.</p>
+      <button class="next-button" data-next="gifts">Келесі</button>
+    </section>
+
+    <!-- 06: bouquet -->
+    <section class="screen flowers-screen" data-screen="flowers" aria-label="Flowers for you">
+      <h2 class="script flowers-title">Жаңа жылдық солмас гүл</h2>
+      <div class="bouquet-stage">
+        <img class="rose-bouquet" src="assets/rose-bouquet.svg" alt="A bouquet of red roses">
+        <span class="bouquet-star bouquet-star-a">✦</span><span class="bouquet-star bouquet-star-b">✦</span>
+      </div>
+      <p class="flowers-caption">Жаңа жылдық сыйлығыңды әдемі гүлдермен толықтыруды жөн көрдім. Бұл гүлдер саған мерекелік көңіл күй сыйласын. Жаңа жылда өмірің де осы гүлдердей әсем, жарқын әрі қуанышқа толы болсын. Әр күнің бақыт пен сәттілікке ұлассын, мерекеңмен! ♡</p>
+      <button class="next-button" data-next="song">Келесі</button>
+    </section>
+
+    <!-- 07: song -->
+    <section class="screen song-screen" data-screen="song" aria-label="Christmas song for you">
+      <h2 class="song-heading"><span>Жаңа жылдық</span><em>әуен, сен үшін</em></h2>
+      <div class="song-player">
+        <div class="youtube-frame">
+          <video src="video.mp4" controls playsinline preload="auto"></video>
+        </div>
+        <img class="song-bow" src="assets/plaid-bow.svg" alt="">
+        <div class="vinyl-disc" aria-hidden="true"><span></span></div>
+      </div>
+      <p class="song-caption">Жаңа жылда әр күнің осы әуендей әдемі әрі ерекше болсын! Күнделікті тірліктен бір сәтке болса да демалып, тек жағымды эмоциялар ал. Алдағы уақытта шаршайтын сәттер аз болып, бастаған әрбір ісің қиындықсыз алға бассын. Ойлаған мақсаттарыңа оңай жетіп, жаныңда әрдайым сенімді әрі шынайы достарың жүрсін. Денің сау, уайымың жоқ, жолың ашық болсын!♡</p>
+      <button class="next-button" data-next="tree">Келесі</button>
+    </section>
+
+    <!-- 08: photo Christmas tree -->
+    <section class="screen tree-screen" data-screen="tree" aria-label="Christmas tree made of photos">
+      <div class="tree-particles" aria-hidden="true"></div>
+      <div class="photo-tree">
+        <div class="tree-star">★</div>
+        <div class="tree-row tree-row-1"><img src="6.jpg" alt="Photo 6" data-photo-number="6"></div>
+        <div class="tree-row tree-row-2"><img src="7.jpg" alt="Photo 7" data-photo-number="7"><img src="8.jpg" alt="Photo 8" data-photo-number="8"></div>
+        <div class="tree-row tree-row-3"><img src="9.jpg" alt="Photo 9" data-photo-number="9"><img src="10.jpg" alt="Photo 10" data-photo-number="10"><img src="11.jpg" alt="Photo 11" data-photo-number="11"></div>
+        <div class="tree-row tree-row-4"><img src="12.jpg" alt="Photo 12" data-photo-number="12"><img src="13.jpg" alt="Photo 13" data-photo-number="13"><img src="14.jpg" alt="Photo 14" data-photo-number="14"><img src="15.jpg" alt="Photo 15" data-photo-number="15"></div>
+        <div class="tree-row tree-row-5"><img src="16.jpg" alt="Photo 16" data-photo-number="16"><img src="17.jpg" alt="Photo 17" data-photo-number="17"><img src="18.jpg" alt="Photo 18" data-photo-number="18"><img src="19.jpg" alt="Photo 19" data-photo-number="19"><img src="20.jpg" alt="Photo 20" data-photo-number="20"></div>
+      </div>
+      <h2 class="tree-greeting">Тек саған арналған естелік!</h2>
+      <button class="restart-button" id="restart">↻ Қайта басынан</button>
+    </section>
+  </main>
+  <audio id="bgm" src="music.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
